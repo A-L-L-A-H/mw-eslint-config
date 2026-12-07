@@ -1,0 +1,32 @@
+﻿{
+    "name":  "@moonwitness/eslint-config",
+    "version":  "2.1.0-rc.2",
+    "description":  "Shared ESLint flat configuration for MoonWitness monorepo",
+    "license":  "ISC",
+    "publishConfig":  {
+                          "access":  "public"
+                      },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/A-L-L-A-H/mw-eslint-config.git"
+                   },
+    "files":  [
+                  "index.js"
+              ],
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "main":  "./index.js",
+    "type":  "module",
+    "exports":  {
+                    ".":  "./index.js"
+                },
+    "dependencies":  {
+                         "@eslint/js":  "^10.0.1",
+                         "eslint-config-prettier":  "^10.1.8",
+                         "typescript-eslint":  "^8.71.0"
+                     },
+    "peerDependencies":  {
+                             "eslint":  "\u003e=9.0.0"
+                         }
+}
