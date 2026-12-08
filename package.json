@@ -1,4 +1,4 @@
-﻿{
+{
     "name":  "@moonwitness/eslint-config",
     "version":  "2.1.0-rc.2",
     "description":  "Shared ESLint flat configuration for MoonWitness monorepo",

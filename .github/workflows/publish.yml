@@ -1,4 +1,4 @@
-﻿name: publish
+name: publish
 
 on:
   workflow_dispatch:
@@ -22,6 +22,6 @@ jobs:
         run: |
           tag=latest
           case "$(node -p "require('./package.json').version")" in *-*) tag=next ;; esac
-          npm publish --access public --provenance --tag "$tag"
+          npm publish --access public --tag "$tag"
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
