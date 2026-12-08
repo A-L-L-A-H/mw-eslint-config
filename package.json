@@ -21,6 +21,9 @@
     "exports":  {
                     ".":  "./index.js"
                 },
+    "scripts":  {
+                  "test":  "bun test tests"
+                },
     "dependencies":  {
                          "@eslint/js":  "^10.0.1",
                          "eslint-config-prettier":  "^10.1.8",
